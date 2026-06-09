@@ -59,6 +59,19 @@ installato automaticamente se assente).
 
 ## Procedura per pubblicare una nuova versione
 
+### Automatica (consigliata)
+
+```
+python rilascia.py 1.0.1 "Cosa è cambiato in questa versione"
+```
+
+Lo script `rilascia.py` controlla che la versione sia più alta dell'attuale,
+aggiorna `VERSION` e `__version__`, ricompila l'installer, fa commit+push della
+repo privata e crea la release pubblica con gli asset corretti. Aggiungi `-y`
+per saltare la richiesta di conferma.
+
+### Manuale
+
 1. Aggiorna `VERSION` e `__version__` in `Sposta Marcatori.py` (stesso numero).
 2. `cd installer && python build.py`.
 3. Crea una release con tag `vX.Y.Z` nella repo pubblica, allegando:
