@@ -84,7 +84,7 @@ UNDO_STACK_MAX = 20
 __version__ = "1.0.0"
 
 GITHUB_OWNER = "WaxStefanoMusic"
-RELEASES_REPO = "Sposta-Marcatori-Releases"
+RELEASES_REPO = "Plugin-Sposta-Marcatori-DaVinci-Releases"
 LATEST_API_URL = "https://api.github.com/repos/%s/%s/releases/latest" % (
     GITHUB_OWNER, RELEASES_REPO)
 # Fallback per scaricare il file se la release non avesse un asset .py.
