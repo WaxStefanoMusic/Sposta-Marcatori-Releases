@@ -84,11 +84,12 @@ UNDO_STACK_MAX = 20
 __version__ = "1.0.0"
 
 GITHUB_OWNER = "WaxStefanoMusic"
-RELEASES_REPO = "Plugin-Sposta-Marcatori-DaVinci-Releases"
+RELEASES_REPO = "Plugin-Sposta-Marcatori-DaVinci"
 LATEST_API_URL = "https://api.github.com/repos/%s/%s/releases/latest" % (
     GITHUB_OWNER, RELEASES_REPO)
-# Fallback per scaricare il file se la release non avesse un asset .py.
-RAW_FALLBACK_URL = "https://raw.githubusercontent.com/%s/%s/main/Sposta_Marcatori.py" % (
+# Fallback per scaricare il file se la release non avesse un asset .py
+# (punta al sorgente reale nella repo, con lo spazio codificato come %20).
+RAW_FALLBACK_URL = "https://raw.githubusercontent.com/%s/%s/main/Sposta%%20Marcatori.py" % (
     GITHUB_OWNER, RELEASES_REPO)
 
 # Percorso del file installato (quello da sovrascrivere in auto-update).

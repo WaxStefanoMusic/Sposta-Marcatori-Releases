@@ -40,7 +40,7 @@ DIST_DIR = os.path.join(HERE, "installer", "dist")
 EXE_PATH = os.path.join(DIST_DIR, "SpostaMarcatori-Installer.exe")
 ASSET_PY = os.path.join(DIST_DIR, "Sposta_Marcatori.py")
 
-RELEASES_REPO = "WaxStefanoMusic/Plugin-Sposta-Marcatori-DaVinci-Releases"
+RELEASES_REPO = "WaxStefanoMusic/Plugin-Sposta-Marcatori-DaVinci"
 
 
 # ---------------------------------------------------------------------------

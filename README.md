@@ -21,7 +21,7 @@ Scarica l'ultimo `SpostaMarcatori-Installer.exe` dalla pagina delle release
 pubbliche e segui la procedura guidata. L'installer copia il plugin nella
 cartella corretta di DaVinci Resolve.
 
-> Repository pubblica delle release: `WaxStefanoMusic/Plugin-Sposta-Marcatori-DaVinci-Releases`
+> Repository (codice + release): `WaxStefanoMusic/Plugin-Sposta-Marcatori-DaVinci`
 
 ### Manuale
 Copia `Sposta Marcatori.py` in:
@@ -66,9 +66,9 @@ python rilascia.py 1.0.1 "Cosa è cambiato in questa versione"
 ```
 
 Lo script `rilascia.py` controlla che la versione sia più alta dell'attuale,
-aggiorna `VERSION` e `__version__`, ricompila l'installer, fa commit+push della
-repo privata e crea la release pubblica con gli asset corretti. Aggiungi `-y`
-per saltare la richiesta di conferma.
+aggiorna `VERSION` e `__version__`, ricompila l'installer, fa commit+push del
+codice e crea la release con gli asset corretti (codice e release stanno nella
+stessa repository). Aggiungi `-y` per saltare la richiesta di conferma.
 
 ### Manuale
 
